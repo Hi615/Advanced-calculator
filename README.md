@@ -15,6 +15,25 @@ A feature-rich calculator built with pure HTML, CSS, and JavaScript.
 - HTML
 - CSS
 - JavaScript
+## Description about languages
+
+##CSS does:
+
+The entire dark theme and colors
+Button styles, hover effects, animations
+The layout and grid of buttons
+Responsive design for mobile
+Font styling (Space Mono + DM Sans)
+
+##JavaScript does:
+
+All the math calculations
+Scientific functions (sin, cos, log, factorial etc.)
+Unit converter logic
+History tracking
+Keyboard support
+Tab switching (Standard / Scientific / Convert / History)
+Display updates in real time
 
 ## Author
 Made with ❤️ by **Himanshu**
