@@ -9,7 +9,7 @@ A feature-rich calculator built with pure HTML, CSS, and JavaScript.
 - 📜 Calculation History
 
 ## Live Demo
-🌐 [Click here to try it live](https://heremycaclulatorweb.netlify.app)
+🌐 https://heremycaclulatorweb.netlify.app/
 
 ## Built With
 - HTML
